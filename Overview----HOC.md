@@ -1,5 +1,3 @@
-# Overview
-
 **HOC** is a high-level component library. It implements preact internally and exposes API loosely coupled with the underlying library. 
 
 **The core motivation** behind building this library to write code for the future. Apply software fundamentals in UI engineering as well. Since ages, **Separation of concerns** was a backend thing, but this is no longer valid. UI logic has become so complex that the developer needs to focus a lot on software designs.
