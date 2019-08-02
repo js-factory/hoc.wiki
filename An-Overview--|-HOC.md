@@ -18,37 +18,4 @@ The conventional approach to developing a UI application would not be efficient.
 
 An evergrowing web app requires to manage its states at different levels such as component, page & application. However, at the top, all narrow down to the component level state with HOC implementation.
 
-```js
-<Provider AppState={state}>
-   <HomePage/>
-</Provider>
-
-// HomePage.js
-export default class HomePage extends Component {
-    state = pagetState
-
-    render(){
-       return(
-          <LayoutBuilder type={this.state.type}>
-               <AboveTheFold {...this.state}>
-          </LayoutBuilder>
-       );
-    }
-}
-
-// AboveTheFold.js
-export default class AboveTheFold extends Component {
-     onClick(){
-        this.state.setState({active: true})
-     }
-     render(){
-         const isActive = this.state;
-         return (
-            
-         )
-     }
-}
-
-
-```
 
