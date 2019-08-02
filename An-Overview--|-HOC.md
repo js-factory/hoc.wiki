@@ -16,6 +16,6 @@ And the list goes on.
 
 The conventional approach to developing a UI application would not be efficient. The developers need to ensure they separate data aggregation from layouts and remote calls from storage etc.
 
-An evergrowing web app requires to manage its states at different levels such as component, page & application. However, at the top, all narrow down to the component level state with HOC implementation.
+An evergrowing web app requires to manage its states at different levels such as component, page & application. However, at the top, all narrow down to the component level state with [HOC Implementation](https://github.com/js-factory/hoc/wiki/HOC-Implementation).
 
 
