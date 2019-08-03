@@ -1,1 +1,3 @@
-Welcome to the hoc wiki!
+If I need to explain HOC in one sentence it would be "Enable teams to build the web application for future"
+
+[Overview](https://github.com/js-factory/hoc/wiki/)
